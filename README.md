@@ -1,5 +1,10 @@
 # Market Data Platform
 
+[![CI](https://github.com/ssssflower/market-data-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/ssssflower/market-data-platform/actions/workflows/ci.yml)
+[![.NET](https://img.shields.io/badge/.NET-10-512BD4)](https://dotnet.microsoft.com/)
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 A small but real **market-data aggregation platform**: it takes fragmented, venue-specific
 price feeds from multiple crypto exchanges and turns them into **one clean, reliable,
 enriched feed** — normalized schema, consolidated best bid/ask, cross-venue spread,

@@ -1,6 +1,19 @@
-@MarketData.Api_HostAddress = http://localhost:5206
+@host = http://localhost:5080
 
-GET {{MarketData.Api_HostAddress}}/weatherforecast/
-Accept: application/json
+### Self-describing index
+GET {{host}}/
 
-###
+### Supported symbols
+GET {{host}}/api/symbols
+
+### Per-venue normalized quotes
+GET {{host}}/api/quotes/BTC-USD
+
+### Consolidated best price / spread / VWAP / quality flags
+GET {{host}}/api/consolidated/BTC-USD
+
+### Normalized candles
+GET {{host}}/api/candles/BTC-USD?limit=200
+
+### Unified stream (Server-Sent Events)
+GET {{host}}/api/stream/BTC-USD
