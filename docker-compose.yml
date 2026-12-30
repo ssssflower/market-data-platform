@@ -1,0 +1,22 @@
+# One command to run the whole platform:  docker compose up --build
+# - api:       .NET market-data aggregation API (mock mode, zero config)
+# - analytics: Python FastAPI indicators + backtester, wired to the API
+services:
+  api:
+    build:
+      context: .
+      dockerfile: src/MarketData.Api/Dockerfile
+    environment:
+      MarketData__Mode: mock          # change to "live" to use real public exchange APIs
+    ports:
+      - "5080:8080"
+
+  analytics:
+    build:
+      context: ./analytics
+    environment:
+      MARKETDATA_API_URL: http://api:8080
+    ports:
+      - "8000:8000"
+    depends_on:
+      - api

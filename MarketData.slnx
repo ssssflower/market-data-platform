@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MarketData.Api/MarketData.Api.csproj" />
+    <Project Path="src/MarketData.Core/MarketData.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MarketData.Core.Tests/MarketData.Core.Tests.csproj" />
+  </Folder>
+</Solution>

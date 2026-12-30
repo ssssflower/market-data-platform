@@ -1,0 +1,39 @@
+# ---- .NET ----
+bin/
+obj/
+*.user
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+*.nupkg
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Node / web ----
+node_modules/
+dist/
+.output/
+.nuxt/
+.vite/
+
+# ---- Editors / OS ----
+.vs/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- Local config / secrets (never commit real keys) ----
+*.local.json
+.env
+.env.*
+!.env.example
